@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "623474148091",
+    "project_id": "purplewheel-3e622",
+    "storage_bucket": "purplewheel-3e622.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623474148091:android:a65785c31bd00f9b92e65e",
+        "android_client_info": {
+          "package_name": "com.minhal128.purplewheel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDPofev1NR8rI0j24Gmav0fux2rgqUOLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

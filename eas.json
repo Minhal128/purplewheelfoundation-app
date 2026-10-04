@@ -1,0 +1,57 @@
+{
+  "cli": {
+    "version": ">= 18.0.1",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_aW5zcGlyZWQtdGVybWl0ZS05OS5jbGVyay5hY2NvdW50cy5kZXYk",
+        "EXPO_PUBLIC_CLERK_OAUTH_CALLBACK_URL": "https://inspired-termite-99.clerk.accounts.dev/v1/oauth_callback",
+        "EXPO_PUBLIC_CLERK_GOOGLE_CALLBACK_URL": "https://inspired-termite-99.clerk.accounts.dev/v1/oauth_callback",
+        "EXPO_PUBLIC_CLERK_FACEBOOK_CALLBACK_URL": "https://inspired-termite-99.clerk.accounts.dev/v1/oauth_callback",
+        "EXPO_PUBLIC_FACEBOOK_APP_ID": "1093007360552964",
+        "EXPO_PUBLIC_API_BASE_URL": "https://plankton-app-btrq9.ondigitalocean.app/api/v1",
+        "EXPO_PUBLIC_PROJECT_NAME_FOR_PROXY": "@minhal.rizvi/purplewheel"
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "NODE_ENV": "production",
+        "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_aW5zcGlyZWQtdGVybWl0ZS05OS5jbGVyay5hY2NvdW50cy5kZXYk",
+        "EXPO_PUBLIC_CLERK_OAUTH_CALLBACK_URL": "https://inspired-termite-99.clerk.accounts.dev/v1/oauth_callback",
+        "EXPO_PUBLIC_CLERK_GOOGLE_CALLBACK_URL": "https://inspired-termite-99.clerk.accounts.dev/v1/oauth_callback",
+        "EXPO_PUBLIC_CLERK_FACEBOOK_CALLBACK_URL": "https://inspired-termite-99.clerk.accounts.dev/v1/oauth_callback",
+        "EXPO_PUBLIC_FACEBOOK_APP_ID": "1093007360552964",
+        "EXPO_PUBLIC_API_BASE_URL": "https://plankton-app-btrq9.ondigitalocean.app/api/v1",
+        "EXPO_PUBLIC_PROJECT_NAME_FOR_PROXY": "@minhal.rizvi/purplewheel"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "NODE_ENV": "production",
+        "EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_aW5zcGlyZWQtdGVybWl0ZS05OS5jbGVyay5hY2NvdW50cy5kZXYk",
+        "EXPO_PUBLIC_CLERK_OAUTH_CALLBACK_URL": "https://inspired-termite-99.clerk.accounts.dev/v1/oauth_callback",
+        "EXPO_PUBLIC_CLERK_GOOGLE_CALLBACK_URL": "https://inspired-termite-99.clerk.accounts.dev/v1/oauth_callback",
+        "EXPO_PUBLIC_CLERK_FACEBOOK_CALLBACK_URL": "https://inspired-termite-99.clerk.accounts.dev/v1/oauth_callback",
+        "EXPO_PUBLIC_FACEBOOK_APP_ID": "1093007360552964",
+        "EXPO_PUBLIC_API_BASE_URL": "https://plankton-app-btrq9.ondigitalocean.app/api/v1",
+        "EXPO_PUBLIC_PROJECT_NAME_FOR_PROXY": "@minhal.rizvi/purplewheel"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

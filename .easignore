@@ -1,0 +1,13 @@
+# Ignore all heavy files not needed for the cloud build
+node_modules/
+.expo/
+.git/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.zip
+temp.txt
